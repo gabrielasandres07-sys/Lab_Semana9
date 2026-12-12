@@ -8,6 +8,10 @@ package labsemana9;
  *
  * @author USER
  */
+import javax.swing.SwingUtilities;
+import logica.ControlSimulacion;
+import vista.TemaVisual;
+import vista.VentanaPrincipal;
 public class LabSemana9 {
 
     /**
@@ -15,6 +19,11 @@ public class LabSemana9 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        SwingUtilities.invokeLater(() -> {
+            TemaVisual.pintarControles();
+            VentanaPrincipal ventana = new VentanaPrincipal(new ControlSimulacion());
+            ventana.setVisible(true);
+        });
     }
     
 }
